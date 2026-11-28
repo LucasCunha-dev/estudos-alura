@@ -1,0 +1,16 @@
+# Arquivos gerados pelo Java (o javac recria a cada compilação)
+*.class
+bin/
+out/
+target/
+build/
+
+# Configurações do editor
+.vscode/
+.idea/
+*.iml
+
+# Arquivos do sistema
+Thumbs.db
+desktop.ini
+.DS_Store
