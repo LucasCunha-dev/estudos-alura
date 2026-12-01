@@ -1,6 +1,6 @@
-# Trabalho da aula 1: tela de boas-vindas
+# Projeto da aula 1: tela de boas-vindas
 
-**Situação:** a fazer.
+**Situação:** em andamento.
 
 ## O desafio
 

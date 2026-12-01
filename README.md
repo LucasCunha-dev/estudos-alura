@@ -4,10 +4,10 @@ Os exercícios e projetos dos cursos da Alura que eu faço no meu plano de estud
 
 ## Como está organizado
 
-Cada curso tem uma pasta, e cada aula do curso tem duas partes:
+Cada curso tem uma pasta com duas partes:
 
-- `codigo-da-aula`: o código que eu escrevo acompanhando os vídeos;
-- `trabalho-aula-N`: um projeto pequeno que eu faço sozinho no fim da aula, usando o que a aula ensinou, com um README do que aprendi.
+- `projetos`: uma pasta por aula (`projeto-aula-1`, `projeto-aula-2`...) com um projeto pequeno que eu faço sozinho no fim da aula, usando o que ela ensinou. Cada uma tem o enunciado, o código em `src` e um README do que aprendi;
+- `codigo-das-aulas`: o código que eu escrevo acompanhando os vídeos, uma pasta por aula.
 
 ## Cursos
 
