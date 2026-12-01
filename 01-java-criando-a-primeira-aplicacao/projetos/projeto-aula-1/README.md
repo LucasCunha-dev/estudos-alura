@@ -1,37 +1,40 @@
-# Projeto da aula 1: tela de boas-vindas
+# Tela de boas-vindas da Carteira de Investimentos
 
-**Situação:** em andamento.
+Meu primeiro programa em Java, feito depois da aula 1. É a tela que aparece quando a minha carteira de investimentos abre no terminal.
 
-## O desafio
+## O que eu fiz
 
-Fazer um programa em Java que mostra no terminal a tela de abertura da sua futura Carteira de Investimentos. Use só o que a aula 1 ensinou.
-
-## O que o programa precisa ter
-
-1. O código fica no arquivo `src/BoasVindas.java`, com a classe `BoasVindas` e o método `main`.
-2. O programa mostra pelo menos 6 linhas. Por exemplo:
+Quando o programa roda, aparece isto:
 
 ```
 ==============================
    CARTEIRA DE INVESTIMENTOS
 ==============================
-Investidor: (seu nome)
-Meta: estágio de tecnologia
-Versão 0.1, em construção
+
+Bem-vindo(a) à sua carteira de investimentos!
+Investidor: Lucas
+Saldo atual: R$ 10.000,00
+Objetivo: Aumentar o patrimônio e alcançar a independência financeira.
+versão: 1.0.0
 ```
 
-3. Rode o programa de dois jeitos:
-   - pelo botão **Run** do VS Code;
-   - pelo terminal do VS Code (menu Terminal > New Terminal): entre na pasta `src` com `cd src`, compile com `javac BoasVindas.java` e rode com `java BoasVindas`. Olhe o arquivo `BoasVindas.class` que apareceu na pasta.
-4. Provoque dois erros e leia o que o Java diz:
-   - apague um `;`, compile de novo e depois conserte;
-   - troque o nome da classe para `Boasvindas` (com o v minúsculo), compile e depois volte ao nome certo.
+## Por que eu fiz assim
 
-## Extra (se quiser)
+- Comecei pela tela de abertura porque a carteira de investimentos é um projeto que eu quero ir aumentando conforme aprendo coisas novas.
+- Coloquei o saldo e o objetivo porque é o que eu quero ver primeiro quando abro uma carteira. Por enquanto o saldo é um número fixo no código. Quando eu aprender a guardar dados, ele vai vir dos investimentos de verdade.
+- Para o título, usei um bloco de texto com três aspas (`"""`) em vez de um `println` para cada linha. Assim, a moldura fica no código do mesmo jeito que aparece na tela.
+- Coloquei a versão porque o programa vai mudar, e eu quero saber qual versão estou rodando.
 
-- Troque um `System.out.println` por `System.out.print` e veja o que muda na tela.
-- Rode direto com `java BoasVindas.java`, sem o `javac`, e veja se o `.class` aparece.
+## Como rodar
 
-## Quando terminar
+```
+cd src
+javac BoasVindas.java
+java BoasVindas
+```
 
-Me conte no chat o que os dois erros disseram. Eu confiro o código, escrevo o resto deste README (o que você aprendeu e o que usou) e mando para o GitHub.
+## O que aprendi
+
+- Todo programa Java começa pelo método `main`, dentro de uma classe com o mesmo nome do arquivo.
+- O `javac` transforma o `.java` num arquivo `.class`, e é esse `.class` que o comando `java` roda.
+- O `System.out.println` escreve uma linha na tela e pula para a próxima.
