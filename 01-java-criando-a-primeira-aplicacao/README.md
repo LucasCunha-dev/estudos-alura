@@ -16,7 +16,7 @@ Faço o commit de cada projeto quando termino. Assim, este repositório vai most
 |---|---|---|
 | 1. Primeiro programa em Java | preparar o ambiente, o primeiro programa, compilação e o arquivo .class | [Tela de boas-vindas da carteira de investimentos](projetos/projeto-aula-1) |
 | 2. Construindo o catálogo de filmes | variáveis, tipos, textos e conversão de valores | [Compra de ações com o saldo da carteira](projetos/projeto-aula-2) |
-| 3. Controlando o fluxo da aplicação | decisões com `if`, leitura de dados e laços | em breve |
+| 3. Controlando o fluxo da aplicação | decisões com `if`, leitura de dados e laços | [Simulador de investimento mês a mês](projetos/projeto-aula-3) |
 | 4. Consolidando conhecimentos | juntar tudo num programa de conta bancária com menu de opções | em breve |
 
 ## O que aprendi no curso
