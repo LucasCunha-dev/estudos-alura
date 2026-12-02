@@ -54,6 +54,7 @@ Lucro em 6 meses: R$ 614,72
 - O rendimento vem do perfil do investidor: conservador (10% ao ano), moderado (12%) ou arrojado (15%). Achei mais natural escolher um perfil do que digitar uma porcentagem. Também fiz isso com um `switch`.
 - Se o usuário digitar uma ação ou um perfil que não existe, o programa avisa e usa uma opção padrão, em vez de parar.
 - O saldo aceita vírgula ou ponto (`10000,00` ou `10000.00`), porque no Brasil a gente escreve com vírgula, e o Java só entende ponto. Por isso troco a vírgula por ponto antes de converter o texto em número.
+- As contas da compra são feitas em centavos, com números inteiros. Com `double`, a conta 292,53 / 41,79 dava 6,999... em vez de 7, e o `(int)` cortava para 6 ações. Em centavos, 29253 / 4179 dá 7 certinho.
 - Se o saldo não dá para comprar nenhuma ação, o programa avisa e encerra, em vez de mostrar uma simulação com zero ações.
 - Para a conta de cada mês, dividi o rendimento do ano por 12. É uma simplificação: 12% ao ano vira 1% ao mês. A cada mês, o valor cresce em cima do valor do mês anterior. Fiz isso com um `for` que vai do mês 1 até o número de meses que o usuário escolheu.
 
@@ -73,4 +74,5 @@ java Simulador
 - O `trim()` tira os espaços das pontas e o `toLowerCase()` deixa tudo minúsculo. Assim, `Itau`, `ITAU` e `itau` viram a mesma coisa.
 - O `switch` com `->` escolhe um caminho para cada valor, e o `default` cuida do que não estava previsto.
 - O `if` com `return` encerra o programa mais cedo quando os dados não fazem sentido.
+- O `double` guarda números quebrados de forma aproximada, e isso dá erro em conta de dinheiro. Por isso, para dinheiro, é melhor fazer a conta em centavos com `long`.
 - O `for` repete uma conta um número certo de vezes, e o valor de uma volta é usado na próxima.

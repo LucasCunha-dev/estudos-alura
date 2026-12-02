@@ -70,9 +70,14 @@ public class Simulador {
         System.out.printf("Quantos meses você quer simular?%n");
         int meses = scanner.nextInt();
         int porAnoInteiro = (int) (porcentagemAno * 100);
-        int acoesPodeComprar =(int) (saldo / valorAcao);
-        double investimentoTotal = acoesPodeComprar * valorAcao;
-        double saldoRestante = saldo - investimentoTotal;
+        // As contas de compra são feitas em centavos (números inteiros) para evitar
+        // erros do double, como 292.53 / 41.79 dar 6.999... em vez de 7
+        long saldoCentavos = Math.round(saldo * 100);
+        long precoCentavos = Math.round(valorAcao * 100);
+        int acoesPodeComprar = (int) (saldoCentavos / precoCentavos);
+        long investidoCentavos = acoesPodeComprar * precoCentavos;
+        double investimentoTotal = investidoCentavos / 100.0;
+        double saldoRestante = (saldoCentavos - investidoCentavos) / 100.0;
 
         if (acoesPodeComprar <= 0) {
             System.out.printf("Saldo insuficiente: R$ %.2f não compra nenhuma ação de %s (R$ %.2f).%n",
