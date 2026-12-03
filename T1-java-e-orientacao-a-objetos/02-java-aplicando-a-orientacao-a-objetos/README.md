@@ -10,7 +10,7 @@ No fim de cada aula, faço um projeto pequeno sozinho, usando o que aprendi até
 
 | Aula | O que a aula ensina | Meu projeto |
 |---|---|---|
-| 1. Modelando o ScreenMatch | criar classes e objetos, atributos e métodos | em breve |
+| 1. Modelando o ScreenMatch | criar classes e objetos, atributos e métodos | [Comparador de investimentos](projetos/projeto-aula-1) |
 | 2. Controlando o acesso e a escrita nos dados da aplicação | encapsulamento, getters e setters | em breve |
 | 3. Reaproveitando características e comportamentos | herança e sobrescrita de métodos | em breve |
 | 4. Aplicando comportamentos em comum | interfaces e polimorfismo | em breve |
