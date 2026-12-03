@@ -13,7 +13,7 @@ Cada curso tem uma pasta com duas partes:
 
 | Fase do plano | Curso | Aulas | Situação |
 |---|---|---|---|
-| T1 · Java e orientação a objetos | [Java: criando a sua primeira aplicação](01-java-criando-a-primeira-aplicacao) | 4 | em andamento |
+| T1 · Java e orientação a objetos | [Java: criando a sua primeira aplicação](01-java-criando-a-primeira-aplicacao) | 4 | concluído |
 
 Os projetos maiores de cada fase ficam em repositórios próprios.
 
