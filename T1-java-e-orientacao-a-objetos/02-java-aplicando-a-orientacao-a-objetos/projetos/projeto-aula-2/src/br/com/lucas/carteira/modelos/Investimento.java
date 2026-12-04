@@ -28,7 +28,7 @@ public class Investimento {
     }
 
     public void setNome(String nome) {
-        if (nome.isBlank()) {
+        if (nome == null || nome.isBlank()) {
            System.out.println("Nome não preenchido!");
            return; 
         }

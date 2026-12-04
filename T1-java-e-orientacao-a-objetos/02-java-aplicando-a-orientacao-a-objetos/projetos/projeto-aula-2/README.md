@@ -50,7 +50,7 @@ Desta vez o CDB ganhou: a taxa dele é bem maior, e isso compensa os 15% de impo
 
 - Os cinco atributos (nome, valor aplicado, taxa mensal, meses e se tem imposto) são `private`. Assim, de fora da classe, o único jeito de mudar um valor é pelo setter.
 - Cada setter confere o valor antes de guardar. Se estiver errado, mostra uma mensagem e sai com `return`, sem mudar nada:
-  - o nome não pode ser vazio (`isBlank()`);
+  - o nome não pode ser vazio nem `null`. Primeiro confiro se é `null` e só depois chamo o `isBlank()`, porque chamar um método em `null` derruba o programa com `NullPointerException`;
   - o valor aplicado tem que ser maior que zero;
   - a taxa mensal vai de 0% a 5%, porque mais do que isso não existe em renda fixa;
   - os meses vão de 1 a 360 (30 anos).
