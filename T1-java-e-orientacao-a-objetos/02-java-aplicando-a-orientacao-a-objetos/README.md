@@ -12,7 +12,7 @@ No fim de cada aula, faço um projeto pequeno sozinho, usando o que aprendi até
 |---|---|---|
 | 1. Modelando o ScreenMatch | criar classes e objetos, atributos e métodos | [Comparador de investimentos](projetos/projeto-aula-1) |
 | 2. Controlando o acesso e a escrita nos dados da aplicação | encapsulamento, getters e setters | [Investimento protegido](projetos/projeto-aula-2) |
-| 3. Reaproveitando características e comportamentos | herança e sobrescrita de métodos | em breve |
+| 3. Reaproveitando características e comportamentos | herança e sobrescrita de métodos | [CDB x LCI com herança](projetos/projeto-aula-3) |
 | 4. Aplicando comportamentos em comum | interfaces e polimorfismo | em breve |
 | 5. Consolidando conhecimentos | juntar tudo num projeto com classes | em breve |
 
