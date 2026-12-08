@@ -6,8 +6,11 @@ Os exercícios e projetos dos cursos da Alura que eu faço no meu plano de estud
 
 Uma pasta por fase do plano (`T1-...`, `T2-...`), e dentro dela uma pasta por curso, na ordem em que faço. Cada curso tem duas partes:
 
-- `projetos`: uma pasta por aula (`projeto-aula-1`, `projeto-aula-2`...) com um projeto pequeno que eu faço sozinho no fim da aula, usando o que ela ensinou. Cada uma tem o código em `src` e um README do que fiz e aprendi;
+- `projetos`: uma pasta por aula (`projeto-aula-1`, `projeto-aula-2`...) com um projeto que eu faço sozinho no fim da aula, usando tudo o que aprendi até ali. Cada uma tem o código em `src` e um README do que fiz e aprendi;
+- `super-projeto-do-curso`: um projeto um pouco maior, de 2 a 3 horas, com tudo o que o curso ensinou;
 - `codigo-das-aulas`: o código que eu escrevo acompanhando os vídeos, uma pasta por aula.
+
+Desde 07/12/2026, cada projeto tem um tema novo e começa do zero, sem copiar código de outro projeto: assim eu escrevo de novo o que já aprendi. Os temas que já usei ficam em [temas-usados.md](temas-usados.md).
 
 ## Cursos
 

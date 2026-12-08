@@ -15,6 +15,7 @@ No fim de cada aula, faço um projeto pequeno sozinho, usando o que aprendi até
 | 3. Reaproveitando características e comportamentos | herança e sobrescrita de métodos | [CDB x LCI com herança](projetos/projeto-aula-3) |
 | 4. Aplicando comportamentos em comum | interfaces e polimorfismo | [Analisador de risco com interface](projetos/projeto-aula-4) |
 | 5. Consolidando conhecimentos | juntar tudo num projeto com classes | [Minha carteira de investimentos](projetos/projeto-aula-5) |
+| Super projeto do curso | tudo o que o curso ensinou, com um tema novo | em breve |
 
 ## O que aprendi no curso
 
