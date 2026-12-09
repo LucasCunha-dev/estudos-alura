@@ -5,6 +5,16 @@ out/
 target/
 build/
 
+# Arquivos gerados pelo Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
 # Configurações do editor
 .vscode/
 .idea/
