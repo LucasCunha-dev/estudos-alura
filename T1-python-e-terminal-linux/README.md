@@ -20,3 +20,11 @@ A primeira fase do meu plano de estudos. Nela aprendo a base do Python: variáve
 | [Python: aplicando boas práticas com PEP 8](12-python-aplicando-boas-praticas-pep-8) | 5 | não começado |
 | [Python e TDD: explorando testes unitários](13-python-tdd-explorando-testes-unitarios) | 5 | não começado |
 | [Linux: gerenciando diretórios, arquivos, permissões e processos](14-linux-gerenciando-diretorios-arquivos-permissoes-processos) | 5 | não começado |
+
+## Como está organizado
+
+Cada curso tem o código das aulas (`codigo-das-aulas`) e um projeto final do curso (`projeto-final-do-curso`), que eu faço quando termino todas as aulas.
+
+## Projeto final da trilha
+
+Quando terminar todos os cursos, faço um projeto maior com tudo o que a trilha ensinou, na pasta [projeto-final-da-trilha](projeto-final-da-trilha). Em breve.

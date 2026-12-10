@@ -4,18 +4,21 @@ O décimo primeiro curso da fase T1. Ele ensina herança, polimorfismo, ambiente
 
 ## Como eu estou estudando
 
-No fim de cada aula, faço um projeto sozinho, com tudo o que aprendi até ali e sempre com um tema novo, começando do zero. No fim do curso, faço um super projeto de 2 a 3 horas, com tudo o que o curso ensinou, na pasta `super-projeto-do-curso`. Cada projeto fica numa pasta própria dentro de `projetos`, com o código e um README explicando o que eu fiz e por quê. O código que escrevo acompanhando os vídeos fica em `codigo-das-aulas`.
+Em `codigo-das-aulas` fica o código que eu escrevo acompanhando os vídeos, uma pasta por aula. Quando termino todas as aulas, faço o projeto final do curso, sozinho, com tudo o que o curso ensinou e um tema novo, começando do zero. Ele fica em `projeto-final-do-curso`, com o código e um README explicando o que eu fiz e por quê.
 
-## Aulas e projetos
+## Aulas
 
-| Aula | O que a aula ensina | Meu projeto |
-|---|---|---|
-| 1. Herança | herança entre classes | em breve |
-| 2. Polimorfismo e método abstrato | polimorfismo e classes abstratas | em breve |
-| 3. Ambientes virtuais | criar um ambiente virtual (`venv`) e instalar pacotes com `pip` | em breve |
-| 4. Requisições, JSON e arquivos | buscar dados de uma API, ler JSON e gravar arquivos | em breve |
-| 5. FastAPI | criar uma API com FastAPI | em breve |
-| Super projeto do curso | tudo o que o curso ensinou, com um tema novo | em breve |
+| Aula | O que a aula ensina |
+|---|---|
+| 1. Herança | herança entre classes |
+| 2. Polimorfismo e método abstrato | polimorfismo e classes abstratas |
+| 3. Ambientes virtuais | criar um ambiente virtual (`venv`) e instalar pacotes com `pip` |
+| 4. Requisições, JSON e arquivos | buscar dados de uma API, ler JSON e gravar arquivos |
+| 5. FastAPI | criar uma API com FastAPI |
+
+## Projeto final do curso
+
+Em breve: o projeto que eu faço quando terminar todas as aulas.
 
 ## O que aprendi no curso
 

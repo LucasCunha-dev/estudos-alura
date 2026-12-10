@@ -4,18 +4,21 @@ O décimo quarto e último curso da fase T1. Ele ensina a usar o terminal do Lin
 
 ## Como eu estou estudando
 
-No fim de cada aula, faço um projeto sozinho, com tudo o que aprendi até ali e sempre com um tema novo, começando do zero. No fim do curso, faço um super projeto de 2 a 3 horas, com tudo o que o curso ensinou, na pasta `super-projeto-do-curso`. Cada projeto fica numa pasta própria dentro de `projetos`, com o código e um README explicando o que eu fiz e por quê. O código que escrevo acompanhando os vídeos fica em `codigo-das-aulas`.
+Em `codigo-das-aulas` fica o código que eu escrevo acompanhando os vídeos, uma pasta por aula. Quando termino todas as aulas, faço o projeto final do curso, sozinho, com tudo o que o curso ensinou e um tema novo, começando do zero. Ele fica em `projeto-final-do-curso`, com o código e um README explicando o que eu fiz e por quê.
 
-## Aulas e projetos
+## Aulas
 
-| Aula | O que a aula ensina | Meu projeto |
-|---|---|---|
-| 1. Explorando o terminal Linux | os comandos básicos do terminal | em breve |
-| 2. Criando novas estruturas de diretórios | criar pastas e arquivos | em breve |
-| 3. Gerenciando estruturas e o sistema | copiar, mover e apagar, e olhar o sistema | em breve |
-| 4. Realizando tarefas administrativas | usuários, permissões e processos | em breve |
-| 5. Acesso remoto no Linux | conectar em outra máquina por SSH | em breve |
-| Super projeto do curso | tudo o que o curso ensinou, com um tema novo | em breve |
+| Aula | O que a aula ensina |
+|---|---|
+| 1. Explorando o terminal Linux | os comandos básicos do terminal |
+| 2. Criando novas estruturas de diretórios | criar pastas e arquivos |
+| 3. Gerenciando estruturas e o sistema | copiar, mover e apagar, e olhar o sistema |
+| 4. Realizando tarefas administrativas | usuários, permissões e processos |
+| 5. Acesso remoto no Linux | conectar em outra máquina por SSH |
+
+## Projeto final do curso
+
+Em breve: o projeto que eu faço quando terminar todas as aulas.
 
 ## O que aprendi no curso
 

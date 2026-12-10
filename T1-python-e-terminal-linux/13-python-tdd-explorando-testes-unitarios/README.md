@@ -4,18 +4,21 @@ O décimo terceiro curso da fase T1. Ele ensina testes unitários com Pytest e T
 
 ## Como eu estou estudando
 
-No fim de cada aula, faço um projeto sozinho, com tudo o que aprendi até ali e sempre com um tema novo, começando do zero. No fim do curso, faço um super projeto de 2 a 3 horas, com tudo o que o curso ensinou, na pasta `super-projeto-do-curso`. Cada projeto fica numa pasta própria dentro de `projetos`, com o código e um README explicando o que eu fiz e por quê. O código que escrevo acompanhando os vídeos fica em `codigo-das-aulas`.
+Em `codigo-das-aulas` fica o código que eu escrevo acompanhando os vídeos, uma pasta por aula. Quando termino todas as aulas, faço o projeto final do curso, sozinho, com tudo o que o curso ensinou e um tema novo, começando do zero. Ele fica em `projeto-final-do-curso`, com o código e um README explicando o que eu fiz e por quê.
 
-## Aulas e projetos
+## Aulas
 
-| Aula | O que a aula ensina | Meu projeto |
-|---|---|---|
-| 1. Testes automatizados | por que testar e o primeiro teste | em breve |
-| 2. Pytest | escrever testes com Pytest | em breve |
-| 3. Test-Driven Development | escrever o teste antes do código | em breve |
-| 4. Exceptions e Marks | testar erros e marcar testes | em breve |
-| 5. Cobertura de testes | medir quanto do código os testes cobrem | em breve |
-| Super projeto do curso | tudo o que o curso ensinou, com um tema novo | em breve |
+| Aula | O que a aula ensina |
+|---|---|
+| 1. Testes automatizados | por que testar e o primeiro teste |
+| 2. Pytest | escrever testes com Pytest |
+| 3. Test-Driven Development | escrever o teste antes do código |
+| 4. Exceptions e Marks | testar erros e marcar testes |
+| 5. Cobertura de testes | medir quanto do código os testes cobrem |
+
+## Projeto final do curso
+
+Em breve: o projeto que eu faço quando terminar todas as aulas.
 
 ## O que aprendi no curso
 
