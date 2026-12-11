@@ -1,4 +1,4 @@
-# T1 · Programação
+# T1 · Python e SQL
 
 **O que eu aprendo:** Python do zero até a orientação a objetos e o consumo de APIs, e o primeiro banco de dados, o PostgreSQL. Git e GitHub ficaram de fora porque já aprendi na faculdade.
 

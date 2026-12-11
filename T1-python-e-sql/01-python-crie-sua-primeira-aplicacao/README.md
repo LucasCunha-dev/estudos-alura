@@ -1,6 +1,6 @@
 # Python: crie a sua primeira aplicação
 
-Curso 01 da trilha T1 · Programação. Cobre sintaxe, decisões, repetições, listas e dicionários. [Página do curso](https://www.alura.com.br/curso-online-python-crie-sua-primeira-aplicacao)
+Curso 01 da trilha T1 · Python e SQL. Cobre sintaxe, decisões, repetições, listas e dicionários. [Página do curso](https://www.alura.com.br/curso-online-python-crie-sua-primeira-aplicacao)
 
 ## Como eu estou estudando
 

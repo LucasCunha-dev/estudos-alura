@@ -6,7 +6,7 @@ Os exercícios e projetos dos cursos da Alura do meu plano de estudos em ciberse
 
 | Trilha | O que é | Por que nessa ordem |
 |---|---|---|
-| [T1 · Programação](T1-programacao) | Python e PostgreSQL (Git e GitHub já aprendi na faculdade) | é a ferramenta que eu uso em todas as outras |
+| [T1 · Python e SQL](T1-python-e-sql) | Python e PostgreSQL (Git e GitHub já aprendi na faculdade) | é a ferramenta que eu uso em todas as outras |
 | [T2 · Base de TI](T2-base-de-ti) | Linux, Bash, PowerShell, redes e HTTP | todo ataque e todo alerta acontecem em cima disso |
 | [T3 · Fundamentos de cibersegurança](T3-fundamentos-de-ciberseguranca) | princípios, Linux seguro, criptografia e falhas web | o vocabulário de toda entrevista da área |
 | [T4 · SOC (Blue Team)](T4-soc-blue-team) | monitorar e responder a ataques | a porta de entrada: no fim da parte 1, começo as candidaturas a estágio |
@@ -33,10 +33,10 @@ Só ataco o que é meu ou o que foi feito para ser atacado (laboratórios, CTFs 
 
 | Trilha | Curso | Carga | Situação |
 |---|---|---|---|
-| [T1 · Programação](T1-programacao) | [Python: crie a sua primeira aplicação](T1-programacao/01-python-crie-sua-primeira-aplicacao) | 8h | em andamento |
-| [T1 · Programação](T1-programacao) | [Python: aplicando a Orientação a Objetos](T1-programacao/02-python-aplicando-orientacao-objetos) | 6h | não começado |
-| [T1 · Programação](T1-programacao) | [Python: avance na Orientação a Objetos e consuma API](T1-programacao/03-python-avance-orientacao-objetos-consuma-api) | 8h | não começado |
-| [T1 · Programação](T1-programacao) | [PostgreSQL](T1-programacao/04-postgresql) | 8h | não começado |
+| [T1 · Python e SQL](T1-python-e-sql) | [Python: crie a sua primeira aplicação](T1-python-e-sql/01-python-crie-sua-primeira-aplicacao) | 8h | em andamento |
+| [T1 · Python e SQL](T1-python-e-sql) | [Python: aplicando a Orientação a Objetos](T1-python-e-sql/02-python-aplicando-orientacao-objetos) | 6h | não começado |
+| [T1 · Python e SQL](T1-python-e-sql) | [Python: avance na Orientação a Objetos e consuma API](T1-python-e-sql/03-python-avance-orientacao-objetos-consuma-api) | 8h | não começado |
+| [T1 · Python e SQL](T1-python-e-sql) | [PostgreSQL](T1-python-e-sql/04-postgresql) | 8h | não começado |
 | [T2 · Base de TI](T2-base-de-ti) | [Linux: diretórios, permissões e processos](T2-base-de-ti/01-linux-diretorios-permissoes-processos) | 8h | não começado |
 | [T2 · Base de TI](T2-base-de-ti) | [Linux: script para processamento de arquivos de logs](T2-base-de-ti/02-linux-script-processamento-logs) | 10h | não começado |
 | [T2 · Base de TI](T2-base-de-ti) | [Redes](T2-base-de-ti/03-redes) | 16h | não começado |

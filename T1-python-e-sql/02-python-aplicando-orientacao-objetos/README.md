@@ -1,6 +1,6 @@
 # Python: aplicando a Orientação a Objetos
 
-Curso 02 da trilha T1 · Programação. Cobre classes, encapsulamento e organização do código. [Página do curso](https://www.alura.com.br/curso-online-python-aplicando-orientacao-objetos)
+Curso 02 da trilha T1 · Python e SQL. Cobre classes, encapsulamento e organização do código. [Página do curso](https://www.alura.com.br/curso-online-python-aplicando-orientacao-objetos)
 
 ## Como eu estou estudando
 

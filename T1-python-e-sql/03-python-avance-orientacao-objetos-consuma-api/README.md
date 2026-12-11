@@ -1,6 +1,6 @@
 # Python: avance na Orientação a Objetos e consuma API
 
-Curso 03 da trilha T1 · Programação. Cobre herança, polimorfismo e consumo de APIs. [Página do curso](https://www.alura.com.br/curso-online-python-avance-orientacao-objetos-consuma-api)
+Curso 03 da trilha T1 · Python e SQL. Cobre herança, polimorfismo e consumo de APIs. [Página do curso](https://www.alura.com.br/curso-online-python-avance-orientacao-objetos-consuma-api)
 
 ## Como eu estou estudando
 

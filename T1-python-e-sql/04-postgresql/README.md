@@ -1,6 +1,6 @@
 # PostgreSQL
 
-Curso 04 da trilha T1 · Programação. Cobre tabelas, SELECT, WHERE e JOIN. [Página do curso](https://www.alura.com.br/curso-online-introducao-postgresql-primeiros-passos)
+Curso 04 da trilha T1 · Python e SQL. Cobre tabelas, SELECT, WHERE e JOIN. [Página do curso](https://www.alura.com.br/curso-online-introducao-postgresql-primeiros-passos)
 
 ## Como eu estou estudando
 
