@@ -1,6 +1,6 @@
 # T1 · Programação
 
-**O que eu aprendo:** Python do zero até a orientação a objetos e o consumo de APIs, Git e GitHub logo no começo, e o primeiro banco de dados, o PostgreSQL.
+**O que eu aprendo:** Python do zero até a orientação a objetos e o consumo de APIs, e o primeiro banco de dados, o PostgreSQL. Git e GitHub ficaram de fora porque já aprendi na faculdade.
 
 **Por que vem aqui:** Em segurança, quase todo trabalho repetitivo vira script em Python: ler milhares de linhas de log, consultar a reputação de um IP numa API, abrir um chamado. SQL ajuda a entender ataques de SQL injection e a consultar logs.
 
@@ -8,11 +8,10 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 01 | [Python: crie a sua primeira aplicação](01-python-crie-sua-primeira-aplicacao) | 8h | não começado |
-| 02 | [Git e GitHub: compartilhando e colaborando em projetos](02-git-github-compartilhando-colaborando-projetos) | 8h | não começado |
-| 03 | [Python: aplicando a Orientação a Objetos](03-python-aplicando-orientacao-objetos) | 6h | não começado |
-| 04 | [Python: avance na Orientação a Objetos e consuma API](04-python-avance-orientacao-objetos-consuma-api) | 8h | não começado |
-| 05 | [PostgreSQL](05-postgresql) | 8h | não começado |
+| 01 | [Python: crie a sua primeira aplicação](01-python-crie-sua-primeira-aplicacao) | 8h | em andamento |
+| 02 | [Python: aplicando a Orientação a Objetos](02-python-aplicando-orientacao-objetos) | 6h | não começado |
+| 03 | [Python: avance na Orientação a Objetos e consuma API](03-python-avance-orientacao-objetos-consuma-api) | 8h | não começado |
+| 04 | [PostgreSQL](04-postgresql) | 8h | não começado |
 
 ## Projeto final da trilha
 

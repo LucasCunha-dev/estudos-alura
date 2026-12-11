@@ -8,10 +8,10 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 12 | [Cibersegurança: princípios](12-ciberseguranca-principios) | 20h | não começado |
-| 13 | [Linux para cibersegurança](13-linux-para-ciberseguranca) | 14h | não começado |
-| 14 | [Criptografia](14-criptografia) | 18h | não começado |
-| 15 | [Pentest: explorando vulnerabilidades em aplicações web](15-pentest-explorando-vulnerabilidades-web) | 10h | não começado |
+| 11 | [Cibersegurança: princípios](11-ciberseguranca-principios) | 20h | não começado |
+| 12 | [Linux para cibersegurança](12-linux-para-ciberseguranca) | 14h | não começado |
+| 13 | [Criptografia](13-criptografia) | 18h | não começado |
+| 14 | [Pentest: explorando vulnerabilidades em aplicações web](14-pentest-explorando-vulnerabilidades-web) | 10h | não começado |
 
 ## Projeto final da trilha
 

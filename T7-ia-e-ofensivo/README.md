@@ -8,11 +8,11 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 39 | [Usos de IA para segurança](39-usos-de-ia-para-seguranca) | 8h | não começado |
-| 40 | [Segurança com agentes e MCPs](40-seguranca-com-agentes-e-mcps) | 10h | não começado |
-| 41 | [Segurança de LLMs](41-seguranca-de-llms) | 20h | não começado |
-| 42 | [Pentest: metodologia](42-pentest-metodologia) | 12h | não começado |
-| 43 | [Burp Suite](43-burp-suite) | 8h | não começado |
+| 38 | [Usos de IA para segurança](38-usos-de-ia-para-seguranca) | 8h | não começado |
+| 39 | [Segurança com agentes e MCPs](39-seguranca-com-agentes-e-mcps) | 10h | não começado |
+| 40 | [Segurança de LLMs](40-seguranca-de-llms) | 20h | não começado |
+| 41 | [Pentest: metodologia](41-pentest-metodologia) | 12h | não começado |
+| 42 | [Burp Suite](42-burp-suite) | 8h | não começado |
 
 ## Projeto final da trilha
 
