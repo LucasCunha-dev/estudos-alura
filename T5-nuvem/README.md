@@ -8,10 +8,10 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 25 | [Computação em Nuvem: fundamentos e segurança](25-computacao-em-nuvem-fundamentos-e-seguranca) | 20h | não começado |
-| 26 | [AWS Cloud Practitioner: Domain 1 e 2](26-aws-cloud-practitioner-domain-1-e-2) | 8h | não começado |
-| 27 | [AWS Cloud Practitioner: Domain 3 e 4](27-aws-cloud-practitioner-domain-3-e-4) | 10h | não começado |
-| 28 | [IAM](28-iam) | 12h | não começado |
+| 01 | [Computação em Nuvem: fundamentos e segurança](01-computacao-em-nuvem-fundamentos-e-seguranca) | 20h | não começado |
+| 02 | [AWS Cloud Practitioner: Domain 1 e 2](02-aws-cloud-practitioner-domain-1-e-2) | 8h | não começado |
+| 03 | [AWS Cloud Practitioner: Domain 3 e 4](03-aws-cloud-practitioner-domain-3-e-4) | 10h | não começado |
+| 04 | [IAM](04-iam) | 12h | não começado |
 
 ## Projeto final da trilha
 

@@ -8,12 +8,12 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 05 | [Linux: diretórios, permissões e processos](05-linux-diretorios-permissoes-processos) | 8h | não começado |
-| 06 | [Linux: script para processamento de arquivos de logs](06-linux-script-processamento-logs) | 10h | não começado |
-| 07 | [Redes](07-redes) | 16h | não começado |
-| 08 | [HTTP](08-http) | 10h | não começado |
-| 09 | [Pentest em aplicações web: fundamentos](09-pentest-aplicacoes-web-fundamentos) | 6h | não começado |
-| 10 | [PowerShell parte 1: a linguagem de scripting moderna](10-powershell-parte-1) | 20h | não começado |
+| 01 | [Linux: diretórios, permissões e processos](01-linux-diretorios-permissoes-processos) | 8h | não começado |
+| 02 | [Linux: script para processamento de arquivos de logs](02-linux-script-processamento-logs) | 10h | não começado |
+| 03 | [Redes](03-redes) | 16h | não começado |
+| 04 | [HTTP](04-http) | 10h | não começado |
+| 05 | [Pentest em aplicações web: fundamentos](05-pentest-aplicacoes-web-fundamentos) | 6h | não começado |
+| 06 | [PowerShell parte 1: a linguagem de scripting moderna](06-powershell-parte-1) | 20h | não começado |
 
 ## Projeto final da trilha
 

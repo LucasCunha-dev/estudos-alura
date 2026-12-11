@@ -8,15 +8,15 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 29 | [AppSec: fundamentos](29-appsec-fundamentos) | 10h | não começado |
-| 30 | [OWASP Top 10](30-owasp-top-10) | 14h | não começado |
-| 31 | [Segurança em aplicações web](31-seguranca-em-aplicacoes-web) | 20h | não começado |
-| 32 | [Segurança de APIs](32-seguranca-de-apis) | 5h | não começado |
-| 33 | [Gerenciamento de segredos](33-gerenciamento-de-segredos) | 10h | não começado |
-| 34 | [Modelagem de ameaças](34-modelagem-de-ameacas) | 10h | não começado |
-| 35 | [SAST](35-sast) | 8h | não começado |
-| 36 | [SCA](36-sca) | 6h | não começado |
-| 37 | [DAST](37-dast) | 8h | não começado |
+| 01 | [AppSec: fundamentos](01-appsec-fundamentos) | 10h | não começado |
+| 02 | [OWASP Top 10](02-owasp-top-10) | 14h | não começado |
+| 03 | [Segurança em aplicações web](03-seguranca-em-aplicacoes-web) | 20h | não começado |
+| 04 | [Segurança de APIs](04-seguranca-de-apis) | 5h | não começado |
+| 05 | [Gerenciamento de segredos](05-gerenciamento-de-segredos) | 10h | não começado |
+| 06 | [Modelagem de ameaças](06-modelagem-de-ameacas) | 10h | não começado |
+| 07 | [SAST](07-sast) | 8h | não começado |
+| 08 | [SCA](08-sca) | 6h | não começado |
+| 09 | [DAST](09-dast) | 8h | não começado |
 
 ## Projeto final da trilha
 

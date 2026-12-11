@@ -8,16 +8,16 @@
 
 | # | Curso | Carga | Situação |
 |---|---|---|---|
-| 15 | [SOC: gestão e operação](15-soc-gestao-e-operacao) | 14h | não começado |
-| 16 | [Active Directory para SOC](16-active-directory-para-soc) | 12h | não começado |
-| 17 | [SIEM](17-siem) | 8h | não começado |
-| 18 | [EDR e resposta a incidentes](18-edr-e-resposta-a-incidentes) | 12h | não começado |
-| 19 | [Phishing](19-phishing) | 8h | não começado |
-| 20 | [SOC: resposta a incidentes, automação e playbooks](20-soc-resposta-incidentes-playbooks) | 18h | não começado |
-| 21 | [Threat Intelligence: MISP e Wazuh](21-threat-intelligence-misp-wazuh) | 8h | não começado |
-| 22 | [Sigma: engenharia de detecção](22-sigma-engenharia-de-deteccao) | 12h | não começado |
-| 23 | [Threat Hunting](23-threat-hunting) | 6h | não começado |
-| 24 | [SOAR e automação de SOC](24-soar-e-automacao-de-soc) | 14h | não começado |
+| 01 | [SOC: gestão e operação](01-soc-gestao-e-operacao) | 14h | não começado |
+| 02 | [Active Directory para SOC](02-active-directory-para-soc) | 12h | não começado |
+| 03 | [SIEM](03-siem) | 8h | não começado |
+| 04 | [EDR e resposta a incidentes](04-edr-e-resposta-a-incidentes) | 12h | não começado |
+| 05 | [Phishing](05-phishing) | 8h | não começado |
+| 06 | [SOC: resposta a incidentes, automação e playbooks](06-soc-resposta-incidentes-playbooks) | 18h | não começado |
+| 07 | [Threat Intelligence: MISP e Wazuh](07-threat-intelligence-misp-wazuh) | 8h | não começado |
+| 08 | [Sigma: engenharia de detecção](08-sigma-engenharia-de-deteccao) | 12h | não começado |
+| 09 | [Threat Hunting](09-threat-hunting) | 6h | não começado |
+| 10 | [SOAR e automação de SOC](10-soar-e-automacao-de-soc) | 14h | não começado |
 
 ## Projeto final da trilha
 
