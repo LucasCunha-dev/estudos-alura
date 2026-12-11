@@ -24,3 +24,10 @@ htmlcov/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Senhas, chaves e tokens (nunca vão para o GitHub)
+.env
+.env.*
+!.env.example
+*.pem
+*.key

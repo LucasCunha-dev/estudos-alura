@@ -17,23 +17,6 @@ Também evito o tema dos vídeos do curso (no curso 2 eram filmes e séries), pa
 | Investimentos (carteira, CDB, LCI, poupança e ações) | T1, curso 1, projetos das aulas 1 a 4; T1, curso 2, projetos das aulas 1 a 5 | 01/12 a 07/12/2026, antes da regra nova |
 | Transportadora (fretes e entregas) | T1, curso 2, super projeto do curso | 12/2026 |
 
-O tema de investimentos volta uma única vez, no super projeto da T4 (Painel de fundos e juros).
+## Projetos das trilhas
 
-## Reservados para os super projetos das fases
-
-Estes temas já estão escolhidos no plano. Não uso em projeto de aula nem de curso.
-
-| Fase | Tema |
-|---|---|
-| T3 | Acidentes nas rodovias federais (dados abertos da PRF) |
-| T4 | Fundos e juros (investimentos) |
-| T5 | Conciliação bancária |
-| T6 | Pagamentos instantâneos |
-| T7 | Agenda de clínica |
-| T8 | Normas do Banco Central e da CVM (ou reclamações bancárias) |
-| T9 | Energia elétrica (dados do ONS) |
-| T16 | Pedidos de loja com fila |
-
-## Ideias de temas ainda livres
-
-Biblioteca, academia, restaurante, campeonato de futebol, estoque de mercado, previsão do tempo, jogo de RPG, hotel, estacionamento, escola de idiomas, pet shop, aluguel de bicicletas, receitas de cozinha, controle de gastos da casa, viagens, eleição de grêmio, oficina mecânica, farmácia, horta, aeroporto, parque de diversões, delivery de pizza.
+Desde 11/12/2026, no Plano Cibersegurança, o projeto de cada trilha já vem definido no README da trilha (analisador de log na T1, o SOC em casa na T4 e assim por diante). Os temas reservados do plano anterior (rodovias da PRF, fundos e juros, conciliação bancária) ficam livres para projetos de curso.
