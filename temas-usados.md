@@ -16,7 +16,14 @@ Também evito o tema dos vídeos do curso (no curso 2 eram filmes e séries), pa
 |---|---|---|
 | Investimentos (carteira, CDB, LCI, poupança e ações) | T1, curso 1, projetos das aulas 1 a 4; T1, curso 2, projetos das aulas 1 a 5 | 01/12 a 07/12/2026, antes da regra nova |
 | Transportadora (fretes e entregas) | T1, curso 2, super projeto do curso | 12/2026 |
+| Cartão de visita, parque de diversões, senhas, conversor de unidades, celular, elevador, personagem de RPG, chamados de suporte de TI e ficha de treino | T1 (Python), curso 2, projetos menores (escada de 9 degraus) | a partir de 12/2026 |
+| Votação do mascote, agenda de contatos, campeonato de futebol, painel de voos, boletim escolar e controle de gastos | T1 (Python), curso 2, projetos menores, pasta `para-depois` (reservados, ainda não feitos) | 12/2026 |
 
 ## Projetos das trilhas
 
 Desde 11/12/2026, no Plano Cibersegurança, o projeto de cada trilha já vem definido no README da trilha (analisador de log na T1, o SOC em casa na T4 e assim por diante). Os temas reservados do plano anterior (rodovias da PRF, fundos e juros, conciliação bancária) ficam livres para projetos de curso.
+
+## Usados pelo EstudoOS
+
+O app anota aqui cada tema quando cria a pasta do projeto.
+- 2026-12-16 · doação de sangue · T1-fundamentos-e-empregabilidade/01-python-crie-sua-primeira-aplicacao/projetos-do-dia/2026-12-16-doacao-de-sangue
